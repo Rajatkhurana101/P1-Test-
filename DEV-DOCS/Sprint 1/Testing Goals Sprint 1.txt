@@ -1,0 +1,30 @@
+Responsiveness Testing
+ Test website on tablet and mobile (iOS, Android).
+ Verify layout adapts correctly to screen size.
+ Check navigation menu collapses on mobile.
+
+Functional Testing
+ Navigation links work on all pages.
+ Product filtering works by category, price, popularity.
+ Add-to-cart and checkout process works end-to-end.
+ User login/logout and profile features function correctly.
+
+Content Testing
+ No broken links (internal/external).
+ All images load properly.
+ Spelling and grammar checked on all pages.
+
+Performance Testing
+ Test page load speed (Google Page Speed Insights / Lighthouse).
+ Optimize image sizes and compress assets.
+ Minify CSS/JS where possible.
+
+SEO Validation
+ Meta titles and descriptions are unique and present.
+ Proper use of H1, H2, and H3 tags.
+ Alt text is provided for all images.
+
+Accessibility
+ Font sizes are legible on all devices.
+ Color contrast passes accessibility standards.
+ Keyboard navigation works.

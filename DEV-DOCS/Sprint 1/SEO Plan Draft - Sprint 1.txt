@@ -1,0 +1,25 @@
+SEO Plan Draft - Sprint 1
+
+Objectives
+
+Keyword Strategy
+ Home Page: Urban Artisans, handmade crafts Australia, unique artisan products
+ Shop Page: buy handmade gifts online, artisan jewellery, custom woodwork
+ Product Pages: (Product Name) online, handmade (product type), eco-friendly (product type) Australia
+
+Meta Tag & H1 Structure Recommendations
+ Title tags should be under 60 characters, unique per page, and contain primary keyword.
+ Meta descriptions should be under 160 characters, include call-to-action, and describe the page.
+ Each page should have a single <h1> tag, followed by hierarchical <h2> and <h3> tags for sub-sections.
+
+On-Page SEO Considerations
+ Use descriptive alt text for all images.
+ Ensure internal linking between related pages (Home - Shop - Product).
+ Optimize site for mobile-first indexing.
+ Include schema markup for products and breadcrumbs.
+
+Future Recommendations
+ Set up Google Search Console & Analytics for monitoring.
+ Submit XML sitemap and enable indexing.
+ Implement structured data for products.
+ Continuously monitor keyword rankings and adjust strategy.
